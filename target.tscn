@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://o6axd64mf57v"]
+
+[ext_resource type="Texture2D" uid="uid://bftb85aq2xb5j" path="res://ball.svg" id="1_t2jmu"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_t2jmu"]
+friction = 0.15
+bounce = 0.81
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_e1yvt"]
+radius = 61.073727
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_t2jmu"]
+radius = 60.671246
+
+[node name="Target (RigidBody2D)" type="RigidBody2D" unique_id=1505466318]
+mass = 0.1
+physics_material_override = SubResource("PhysicsMaterial_t2jmu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1782925584]
+shape = SubResource("CircleShape2D_e1yvt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=113943257]
+texture = ExtResource("1_t2jmu")
+
+[node name="Hitbox (Area2D)" type="Area2D" parent="." unique_id=35695170]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox (Area2D)" unique_id=1261907830]
+shape = SubResource("CircleShape2D_t2jmu")
+debug_color = Color(0.8075334, 0.36080766, 0.5398203, 0.41960785)

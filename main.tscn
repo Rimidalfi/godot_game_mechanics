@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://elr4ryrxankp"]
+
+[ext_resource type="PackedScene" uid="uid://4bouv24d30sw" path="res://enviroment.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://o6axd64mf57v" path="res://target.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://dycdgydlo1umx" path="res://player.tscn" id="4_1bvp3"]
+
+[node name="Node2D" type="Node2D" unique_id=1651272277]
+
+[node name="StaticBody2D" parent="." unique_id=1554627114 instance=ExtResource("1_ig7tw")]
+position = Vector2(0, 609)
+
+[node name="StaticBody2D2" parent="." unique_id=50771230 instance=ExtResource("1_ig7tw")]
+position = Vector2(0, 718)
+rotation = -1.5707964
+
+[node name="StaticBody2D3" parent="." unique_id=1083221660 instance=ExtResource("1_ig7tw")]
+position = Vector2(1112, 699)
+rotation = -1.5707964
+
+[node name="StaticBody2D4" parent="." unique_id=1008105043 instance=ExtResource("1_ig7tw")]
+position = Vector2(853, 1573)
+rotation = -1.5707964
+
+[node name="RigidBody2D" parent="." unique_id=1505466318 instance=ExtResource("2_0xm2m")]
+position = Vector2(874, 354)
+
+[node name="Player" parent="." unique_id=422317814 instance=ExtResource("4_1bvp3")]
+position = Vector2(152, 168)

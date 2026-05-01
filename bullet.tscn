@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://buiafdvyir6no"]
+
+[ext_resource type="Texture2D" uid="uid://cn4mih8raq74p" path="res://red_ball.svg" id="1_v7oki"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_omlxw"]
+radius = 4.0
+
+[node name="Bullet (Area2D)" type="Area2D" unique_id=1800193621]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1036803056]
+shape = SubResource("CircleShape2D_omlxw")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2082047142]
+scale = Vector2(0.062499996, 0.062499996)
+texture = ExtResource("1_v7oki")
